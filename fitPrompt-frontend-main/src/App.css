@@ -1,0 +1,53 @@
+.group-button::before,
+.group-button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  background-color: #d55900;
+  z-index: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.group-button::before {
+  transform: scaleX(1.05);
+  height: 50px;
+  top: 19%;
+  opacity: 0.3;
+}
+
+.group-button::after {
+  transform: scaleX(1.15);
+  top: 15%;
+  opacity: 0.15;
+}
+
+/* 🔥 Hover effect: scale down on hover */
+.group-button:hover::before {
+  transform: scale(0.8);
+}
+
+.group-button:hover::after {
+  transform: scale(0.8);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 30s linear infinite;
+}
+
+/* Pause animation on hover */
+.animate-scroll:hover {
+  animation-play-state: paused;
+}

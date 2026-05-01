@@ -1,0 +1,10 @@
+{
+  "files": ["./src/**/*.js", "./src/**/*.jsx"],
+  "references": [],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}
